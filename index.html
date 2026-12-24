@@ -127,7 +127,7 @@
     .hero-section {
       position: relative;
       min-height: 88vh;
-      background-image: url('/sito-al-campo-base/Webp/Webp/1000civitella.webp');
+      background-image: url('./Webp/1000civitella.webp');
       background-size: cover;
       background-position: center;
       display: flex;
@@ -673,7 +673,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-14">
           <!-- CARD #1 -->
           <article class="poi-card">
-            <div class="poi-bg-photo" style="background-image:url('/sito-al-campo-base/Webp/1007civitella.webp');"></div>
+            <div class="poi-bg-photo" style="background-image:url('./Webp/1007civitella.webp');"></div>
             <div class="poi-card-inner">
               <div class="poi-content-limit">
                 <i data-lucide="landmark" class="w-7 h-7 text-[#f12911] mb-3"></i>
@@ -690,7 +690,7 @@
           </article>
           <!-- CARD #2 -->
           <article class="poi-card">
-            <div class="poi-bg-photo" style="background-image:url('/sito-al-campo-base/Webp/3002animali.webp');"></div>
+            <div class="poi-bg-photo" style="background-image:url('./Webp/3002animali.webp');"></div>
             <div class="poi-card-inner">
               <div class="poi-content-limit">
                 <i data-lucide="paw-print" class="w-7 h-7 text-[#f12911] mb-3"></i>
@@ -707,7 +707,7 @@
           </article>
           <!-- CARD #3 -->
           <article class="poi-card">
-            <div class="poi-bg-photo" style="background-image:url('/sito-al-campo-base/Webp/2003lago.webp');"></div>
+            <div class="poi-bg-photo" style="background-image:url('./Webp/2003lago.webp');"></div>
             <div class="poi-card-inner">
               <div class="poi-content-limit">
                 <i data-lucide="waves" class="w-7 h-7 text-[#f12911] mb-3"></i>
@@ -724,7 +724,7 @@
           </article>
           <!-- CARD #4 -->
           <article class="poi-card">
-            <div class="poi-bg-photo" style="background-image:url('/sito-al-campo-base/Webp/4001camosciara.webp');"></div>
+            <div class="poi-bg-photo" style="background-image:url('./Webp/4001camosciara.webp');"></div>
             <div class="poi-card-inner">
               <div class="poi-content-limit">
                 <i data-lucide="mountain" class="w-7 h-7 text-[#f12911] mb-3"></i>
@@ -774,7 +774,7 @@
         <!-- TAB: PRIMAVERA E ESTATE -->
         <div id="content-estate" class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14 bg-[#ebe3d9] text-black p-6 rounded-3xl border border-black/15">
           <div>
-            <img src="sito-al-campo-base/Webp/1004civitella.webp" alt="Primavera e Estate a Civitella Alfedena" class="w-full h-full object-cover rounded-2xl min-h-[260px]" />
+            <img src="./Webp/1004civitella.webp" alt="Primavera e Estate a Civitella Alfedena" class="w-full h-full object-cover rounded-2xl min-h-[260px]" />
           </div>
           <div class="md:col-span-2 flex flex-col justify-between gap-6 text-left">
             <div>
@@ -807,7 +807,7 @@
         <!-- TAB: AUTUNNO E INVERNO -->
         <div id="content-inverno" class="hidden grid-cols-1 md:grid-cols-3 gap-6 mb-14 bg-[#ebe3d9] text-black p-6 rounded-3xl border border-black/15">
           <div>
-            <img src="/sito-al-campo-base/Webp/2001lago.webp" alt="Autunno e Inverno sul lago di Barrea" class="w-full h-full object-cover rounded-2xl min-h-[260px]" />
+            <img src="./Webp/2001lago.webp" alt="Autunno e Inverno sul lago di Barrea" class="w-full h-full object-cover rounded-2xl min-h-[260px]" />
           </div>
           <div class="md:col-span-2 flex flex-col justify-between gap-6 text-left">
             <div>
@@ -1316,7 +1316,7 @@
     }, { threshold: 0.1 });
     revealElements.forEach(el => revealObserver.observe(el));
     // 5. GALLERIA FOTOGRAFICA (33 FOTO) + FILTRI + LIGHTBOX
-    const galleryBasePath = '/sito-al-campo-base/Webp/';
+    const galleryBasePath = './Webp/';
     const galleryData = [
       { file: '001ingresso.webp', cat: 'relax', caption: 'L’ingresso' },
       { file: '002ingresso.webp', cat: 'relax', caption: 'Il salone di ingresso con il camino' },
